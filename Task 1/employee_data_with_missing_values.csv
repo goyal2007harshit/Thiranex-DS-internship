@@ -1,0 +1,101 @@
+Name,Age,Salary,Join_Date,Department
+Meera Jain,40.0,74900.0,2021-11-24,IT
+Rohan Singh,,74500.0,2018-11-18,IT
+Aarav Mehta,57.0,83200.0,2025-12-02,Sales
+Nisha Bansal,31.0,43500.0,2021-07-13,Customer Support
+Riya Mehta,59.0,74700.0,2018-10-30,Operations
+Saanvi Sharma,,53100.0,2019-06-02,Marketing
+Arjun Malhotra,53.0,60200.0,,Sales
+Riya Gupta,31.0,45300.0,2017-08-15,Sales
+Meera Malhotra,33.0,,2017-01-27,Operations
+Arjun Reddy,21.0,34100.0,,Customer Support
+Arjun Verma,33.0,49100.0,2021-06-19,Sales
+Reyansh Verma,54.0,87500.0,2021-08-17,Operations
+Meera Jain,38.0,90300.0,2018-04-04,IT
+Aadhya Reddy,53.0,72500.0,2015-06-03,Marketing
+Myra Verma,48.0,47100.0,2015-04-26,Customer Support
+Diya Gupta,34.0,69300.0,2024-10-18,IT
+Kabir Reddy,22.0,52800.0,2022-09-07,
+Myra Singh,,62000.0,2015-05-12,Finance
+Ishaan Malhotra,41.0,65900.0,2025-07-05,Sales
+Diya Verma,31.0,52100.0,2018-04-09,Customer Support
+Arjun Bansal,33.0,65200.0,2015-01-13,Finance
+Rohan Sharma,55.0,65500.0,2024-08-21,Customer Support
+Kabir Gupta,26.0,47800.0,2023-04-08,Operations
+Rohan Verma,41.0,59900.0,2015-07-07,Sales
+Aarav Agarwal,52.0,67200.0,2016-02-03,Finance
+Arjun Joshi,26.0,67500.0,2018-04-05,IT
+Reyansh Verma,,,2022-05-21,Finance
+Ananya Patel,52.0,,2015-01-12,
+,46.0,65500.0,,Operations
+Dev Sharma,57.0,,2015-03-14,Sales
+Aarav Singh,24.0,54100.0,2023-07-02,Sales
+Aanya Patel,29.0,59500.0,2021-03-06,Finance
+Reyansh Patel,54.0,86700.0,2020-05-19,Marketing
+Reyansh Joshi,27.0,63500.0,2025-12-16,Operations
+Aanya Malhotra,25.0,,2025-07-03,Finance
+Reyansh Bansal,26.0,43800.0,2019-05-05,Marketing
+Reyansh Sharma,60.0,71500.0,2017-07-03,Finance
+Aadhya Jain,34.0,69600.0,2020-06-15,Finance
+Aanya Reddy,52.0,73500.0,2022-08-28,Operations
+Aarav Agarwal,35.0,31900.0,,Sales
+Vivaan Bansal,31.0,68300.0,,IT
+Reyansh Kumar,30.0,56100.0,2023-07-25,Finance
+Reyansh Gupta,46.0,90500.0,2022-06-03,IT
+Myra Patel,32.0,98100.0,2020-02-15,IT
+Kabir Gupta,47.0,71800.0,2025-11-07,Sales
+Aadhya Verma,30.0,66100.0,2022-09-09,IT
+Ira Bansal,34.0,74500.0,2020-05-03,Operations
+Krishna Kumar,35.0,63400.0,2020-05-21,Marketing
+Dev Mehta,55.0,71600.0,2023-07-19,Marketing
+Kabir Agarwal,,58500.0,2025-07-24,Finance
+Diya Patel,58.0,107100.0,,IT
+Reyansh Bansal,29.0,48000.0,2020-11-02,Customer Support
+Aditya Gupta,40.0,82400.0,2020-12-30,IT
+Aarav Singh,51.0,62300.0,2022-12-03,Operations
+Meera Mehta,47.0,53100.0,2016-08-08,HR
+Ananya Agarwal,27.0,44500.0,2019-07-08,Sales
+,23.0,55300.0,2024-11-16,Operations
+Myra Malhotra,47.0,52000.0,2019-07-27,Operations
+Riya Shah,42.0,52900.0,2025-05-10,Finance
+Reyansh Jain,25.0,,2016-09-29,
+Krishna Jain,44.0,,2015-07-04,Finance
+Aarav Sharma,,96400.0,2019-07-06,IT
+Ishaan Kumar,23.0,44300.0,2020-04-19,
+Ishaan Patel,38.0,45000.0,2017-01-28,HR
+Aadhya Joshi,35.0,88200.0,2022-06-26,
+Dev Jain,41.0,68000.0,2019-12-28,Sales
+Aarav Mehta,29.0,,2019-02-05,Finance
+Ishaan Bansal,59.0,80500.0,2017-08-09,IT
+Krishna Gupta,55.0,80700.0,2020-11-16,Finance
+Ishaan Reddy,36.0,70900.0,2023-01-04,HR
+Rohan Shah,34.0,77900.0,2016-02-07,Finance
+Nisha Malhotra,22.0,61500.0,2020-07-03,IT
+Rohan Shah,55.0,65400.0,2025-07-26,Marketing
+Kabir Joshi,33.0,73800.0,2018-07-28,Finance
+Saanvi Patel,57.0,85400.0,2019-08-25,Operations
+Saanvi Patel,,67700.0,2021-01-18,HR
+Rohan Shah,57.0,68200.0,2020-03-14,Marketing
+Aarav Bansal,51.0,66400.0,2020-11-12,HR
+Nisha Sharma,34.0,32800.0,2023-09-26,Sales
+Aanya Shah,54.0,71300.0,2021-06-08,Finance
+Reyansh Bansal,41.0,60300.0,2022-06-11,Marketing
+Nisha Shah,35.0,52500.0,2015-06-11,Operations
+Dev Malhotra,49.0,49600.0,2017-10-09,Customer Support
+Myra Mehta,58.0,62700.0,2023-10-24,Sales
+Aanya Agarwal,22.0,47400.0,2019-12-07,Operations
+Ananya Bansal,60.0,,2024-11-17,Sales
+Krishna Jain,31.0,66600.0,2022-01-24,IT
+Ira Malhotra,53.0,85500.0,2015-11-21,IT
+Rohan Shah,50.0,97100.0,2018-06-08,IT
+Ishaan Gupta,48.0,59900.0,2021-11-06,
+Aanya Mehta,53.0,60700.0,2025-12-26,HR
+Ananya Singh,42.0,51600.0,2021-12-21,
+Myra Singh,40.0,46600.0,2018-12-04,Marketing
+Rohan Mehta,60.0,83000.0,2017-06-08,Operations
+Saanvi Kumar,36.0,66200.0,2021-12-29,Sales
+Krishna Sharma,50.0,50700.0,2020-09-26,Sales
+Reyansh Bansal,59.0,84400.0,2017-02-02,
+,29.0,74200.0,2017-04-26,IT
+,52.0,104500.0,2021-06-08,IT
+Ira Malhotra,26.0,71000.0,2020-02-20,IT
